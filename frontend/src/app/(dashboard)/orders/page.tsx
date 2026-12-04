@@ -66,7 +66,7 @@ import {
 } from "@/components/layout/navigation-config";
 
 // Sequential Pipeline Definition
-export const PIPELINE_SEQUENCE = [
+const PIPELINE_SEQUENCE = [
   { code: "RECEIVED", name: "Order Received", step: 1 },
   { code: "PREPRESS_QUEUED", name: "Prepress Queued", step: 2 },
   { code: "PREPRESS_PASSED", name: "Prepress Approved", step: 3 },
